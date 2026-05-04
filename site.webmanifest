@@ -1,0 +1,13 @@
+{
+  "name": "gateio|looks",
+  "short_name": "gateio|looks",
+  "description": "Gate.io Login — Gate IO Wallet & American Women's Fashion Hub",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0508",
+  "theme_color": "#be185d",
+  "icons": [
+    { "src": "favicon.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "favicon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
